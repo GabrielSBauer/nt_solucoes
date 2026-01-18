@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    <title>NT Soluções - Nathan de Ávila</title>
+</head>
+
+<body>
+    <nav class="nav">
+    <div class="logo">NT SOLUÇÕES</div>
+    
+    <button class="hamburger" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul class="navlist" id="nav-menu">
+        <li><a href="#Home" onclick="toggleMenu()">Início</a></li>
+        <li><a href="#servicos" onclick="toggleMenu()">Serviços</a></li>
+        <li><a href="#sobre" onclick="toggleMenu()">Sobre</a></li>
+        <li><a href="https://wa.me/5517997291989" target="_blank" class="nav-btn" onclick="toggleMenu()">Contato</a></li>
+    </ul>
+</nav>
+
+    <section id="Home" class="main">
+        <div class="hero-content">
+            <h3>Olá, Rio Preto e Região!</h3>
+            <h1>Eu sou o Nathan,<br>da <span class="destaque">NT SOLUÇÕES</span></h1>
+            <p class="slogan">Sua Parceira em Tecnologia e Infraestrutura!</p>
+            
+            <a href="https://wa.me/5517997291989" target="_blank">
+                <button class="button-action">
+                    <i class="fa-brands fa-whatsapp"></i> Fazer Orçamento (17) 99729-1989
+                </button>
+            </a>
+        </div>
+        </section>
+    <section id="servicos" class="servicos">
+        <h2>Nossos Serviços</h2>
+        <p>Soluções completas para sua casa ou empresa</p>
+
+        <div class="lista-servicos">
+            <div class="card-servico">
+                <i class="fa-solid fa-bolt icone"></i>
+                <h3>Elétrica</h3>
+                <p>Instalações e manutenção elétrica residencial e predial.</p>
+            </div>
+
+            <div class="card-servico">
+                <i class="fa-solid fa-lock icone"></i>
+                <h3>Segurança</h3>
+                <p>Câmeras, alarmes e controle de acesso para sua proteção.</p>
+            </div>
+
+            <div class="card-servico">
+                <i class="fa-solid fa-wifi icone"></i>
+                <h3>Automação</h3>
+                <p>Casas inteligentes, controle por voz e redes estruturadas.</p>
+            </div>
+
+            <div class="card-servico">
+                <i class="fa-regular fa-snowflake icone"></i>
+                <h3>Climatização</h3>
+                <p>Instalação e limpeza de ar-condicionado.</p>
+            </div>
+        </div>
+
+        <a href="https://wa.me/5517997291989" target="_blank">
+            <button class="acao">
+                Solicitar Visita Técnica
+            </button>
+        </a>
+    </section>
+    <section id="sobre" class="sobre">
+        <div class="sobre-texto">
+            <h2>Sobre o Nathan</h2>
+            <p>
+                Com ampla experiência em Rio Preto e região, a <strong>NT Soluções</strong> liderada por Nathan de Ávila, é referência em qualidade e confiança.
+            </p>
+            <br>
+            <p>
+                Nosso objetivo é levar conforto e segurança através da tecnologia. Seja para instalar um ar-condicionado, configurar sua rede wi-fi ou garantir a segurança elétrica do seu imóvel, nós temos a solução ideal.
+            </p>
+        </div>
+        <img class="images" src="imagens/Gemini_Generated_Image_4ou6n64ou6n64ou6.png" alt="Foto Nathan de Ávila">
+    </section>
+    <footer>
+        <div class="footer-content">
+            <h3>NT SOLUÇÕES</h3>
+            <p>Nathan de Ávila - Tecnologia e Infraestrutura</p>
+            <p><i class="fa-brands fa-whatsapp"></i> (17) 99729-1989</p>
+        </div>
+        <div class="copy">
+            <p>&copy; 2024 Todos direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script>
+    function toggleMenu() {
+        const navList = document.getElementById('nav-menu');
+        navList.classList.toggle('active');
+    }
+    </script>
+    </body>
+</html>
